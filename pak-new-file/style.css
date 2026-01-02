@@ -1,0 +1,91 @@
+.food-card{
+    color:rgb(60, 0, 255) ;
+    text-align: center;
+    margin: 20px;
+    font-style: italic;
+    font-size: 10px;
+    border: 2px solid rgb(0, 200, 255);
+    padding: 10px;
+}
+ol{
+    color: rgb(253, 253, 253);
+    background-color: brown;
+}
+li{
+    list-style: none;
+}
+#bangladesh{
+     background-color: rgba(196, 209, 209, 0.876);
+     text-align: justify;
+     color: brown;
+     margin: (100% -40px);
+     margin: 20px;
+     padding: 10px;
+
+}
+.hello-bangladesh{
+    background-color: bisque;
+    color: rgb(0, 16, 16);
+    margin: 10px 30px;
+    width: (100% - 40px);
+    text-align: justify;
+    padding: 10px;
+}
+
+.imge-imgbackground{
+    background-image: url(/image/anton-maksimov-5642-su-MSzGw5V0ui8-unsplash.jpg);
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.name{
+    color: aliceblue;
+    text-align: center;
+}
+.name >p{
+    margin: 30px;
+    padding: 20px;
+    border-radius: 20px 0px 40px 10px;
+    border: 2px solid red;
+    background-color: rgba(245, 245, 220, 0.067);
+}
+.child-div{
+    background-color: rgb(3, 76, 76);
+    border: 2px solid rgb(0, 204, 255);
+    color: rgb(255, 252, 252);
+    margin: 20px;
+    padding: 10px;
+}
+.child-div >img{
+    width: 100%;
+
+    
+}
+.box-color-box{
+    border: 3px solid rgb(0, 255, 251);
+    background-color: rgb(52, 15, 76);
+    color: aliceblue;
+    margin: 20px;
+    padding: 10px;
+    text-align: justify;
+    border-radius: 30px 0px 70px 10px;
+    box-shadow: -6px 3px  10px 8px rgb(11, 12, 89) ;
+}
+.div-button-kaj-korbo{
+    border: 1px solid;
+    margin: 20px;
+    text-align: center;
+    background-color: bisque;
+}
+button{
+    margin-bottom: 20px;
+    color: brown;
+    border-width: 5px;
+    border-style:dotted;
+}
+span{
+    background-color: aquamarine;
+    display:block;
+    text-align: center;
+}
